@@ -29,7 +29,6 @@ Busco mi primera experiencia profesional en el área de **Data Analytics**, dond
 ### 🌐 **Conectemos**
 📫 carassalefelipe@gmail.com
 💼 linkedin.com/in/felipe-carassale-31a226351 
-📊 [Portafolio o proyectos destacados si tenés]
 
 ---
 
